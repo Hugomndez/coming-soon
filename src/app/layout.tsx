@@ -1,7 +1,8 @@
-import { libreFranklin } from '@/fonts';
-import '@/styles/globals.css';
 import type { Metadata } from 'next';
 import { Toaster } from 'react-hot-toast';
+
+import '@/styles/globals.css';
+import { libreFranklin } from '@/fonts';
 
 export const metadata: Metadata = {
   title: 'Coming Soon!',
@@ -14,9 +15,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang='en'
-      dir='ltr'>
+    <html lang="en" dir="ltr">
       <body className={libreFranklin.className}>
         {children}
         <Toaster />

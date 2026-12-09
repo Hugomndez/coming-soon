@@ -2,7 +2,7 @@ import type { FormEventTarget, SubscriptionState } from '@/entities/models/subsc
 import { subscriptionSchema } from '@/entities/models/subscription';
 
 export const validateForm = (
-  data: FormEventTarget
+  data: FormEventTarget,
 ): {
   fieldErrors: SubscriptionState['form']['fieldErrors'];
   status: SubscriptionState['status'];

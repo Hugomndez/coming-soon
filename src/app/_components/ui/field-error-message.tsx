@@ -5,11 +5,7 @@ type FieldErrorMessageProps = HTMLAttributes<HTMLSpanElement> & {
   messages?: string[];
 };
 
-export default function FieldErrorMessage({
-  showError,
-  messages,
-  ...props
-}: FieldErrorMessageProps) {
+export default function FieldErrorMessage({ showError, messages, ...props }: FieldErrorMessageProps) {
   const message = messages?.[0] ?? ''; // Display only the first error message if multiple are present
 
   return <span {...props}>{showError ? message : <>&nbsp;</>}</span>;

@@ -1,18 +1,15 @@
-import logo from '@/public/images/logo.svg';
 import Image from 'next/image';
+import logo from '@/public/images/logo.svg';
+
 import { SubscriptionForm } from '../SubscriptionForm';
+
 import styles from './coming-soon.module.css';
 
 export default function ComingSoon() {
   return (
     <main className={styles.main}>
       <div className={styles.content}>
-        <Image
-          className={styles.logo}
-          alt='Ping Logo'
-          src={logo}
-          priority
-        />
+        <Image className={styles.logo} alt="Ping Logo" src={logo} priority />
         <h1 className={styles.title}>
           We are launching <span>soon!</span>
         </h1>
@@ -21,15 +18,11 @@ export default function ComingSoon() {
       </div>
       <span className={styles.attribution}>
         Challenge by{' '}
-        <a
-          href='https://www.frontendmentor.io?ref=challenge'
-          target='_blank'>
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
           Frontend Mentor
         </a>
         . Coded by{' '}
-        <a
-          href='https://hugomendez.dev'
-          target='_blank'>
+        <a href="https://hugomendez.dev" target="_blank">
           Hugo Méndez
         </a>
         .

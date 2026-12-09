@@ -5,7 +5,7 @@ export class ValidationError extends Error {
     message: string,
     fieldErrors: Record<string, string[]>,
     fieldBlurs: Record<string, boolean>,
-    options?: ErrorOptions
+    options?: ErrorOptions,
   ) {
     super(message, options);
     this.fieldErrors = fieldErrors;

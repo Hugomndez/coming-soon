@@ -1,5 +1,6 @@
 import type { HTMLAttributes } from 'react';
 import { useFormStatus } from 'react-dom';
+
 import Spinner from './spinner';
 
 type SubmitButtonProps = HTMLAttributes<HTMLButtonElement> & {
@@ -11,10 +12,7 @@ export default function SubmitButton({ defaultText, disabled, ...props }: Submit
   const { pending } = useFormStatus();
 
   return (
-    <button
-      type='submit'
-      disabled={pending || disabled}
-      {...props}>
+    <button type="submit" disabled={pending || disabled} {...props}>
       {pending ? <Spinner /> : defaultText}
     </button>
   );

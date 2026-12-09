@@ -1,8 +1,9 @@
-import type { FormEventTarget, SubscriptionState } from '@/entities/models/subscription';
 import type { ChangeEvent, FocusEvent } from 'react';
 import { useActionState, useEffect, useEffectEvent } from 'react';
 import toast from 'react-hot-toast';
 import { useImmer } from 'use-immer';
+import type { FormEventTarget, SubscriptionState } from '@/entities/models/subscription';
+
 import subscriptionAction from './subscription-form.action';
 import { validateForm } from './utils';
 
