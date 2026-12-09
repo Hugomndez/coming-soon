@@ -8,7 +8,7 @@ type SubmitButtonProps = HTMLAttributes<HTMLButtonElement> & {
   disabled?: boolean;
 };
 
-export default function SubmitButton({ defaultText, disabled, ...props }: SubmitButtonProps) {
+const SubmitButton = ({ defaultText, disabled, ...props }: SubmitButtonProps) => {
   const { pending } = useFormStatus();
 
   return (
@@ -16,4 +16,6 @@ export default function SubmitButton({ defaultText, disabled, ...props }: Submit
       {pending ? <Spinner /> : defaultText}
     </button>
   );
-}
+};
+
+export default SubmitButton;

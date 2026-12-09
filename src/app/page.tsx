@@ -1,5 +1,5 @@
 import { ComingSoon } from '@/components/ComingSoon';
 
-export default function Home() {
-  return <ComingSoon />;
-}
+const Home = () => <ComingSoon />;
+
+export default Home;

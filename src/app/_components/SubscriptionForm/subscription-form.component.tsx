@@ -6,12 +6,12 @@ import useSubscriptionForm from './use-subscription-form.hook';
 
 import styles from './subscription-form.module.css';
 
-export default function SubscriptionForm() {
+const SubscriptionForm = () => {
   const { formState, formAction, formHasErrors, handleBlur, handleChange, isFieldError } = useSubscriptionForm();
 
   return (
     <form className={styles.form} action={formAction}>
-      <label htmlFor="email">
+      <label htmlFor="email" aria-label="Email address">
         <input
           id="email"
           type="text"
@@ -32,4 +32,6 @@ export default function SubscriptionForm() {
       />
     </form>
   );
-}
+};
+
+export default SubscriptionForm;

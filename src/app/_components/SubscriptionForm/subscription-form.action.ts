@@ -4,7 +4,7 @@ import { subscriptionController } from '@/di/container';
 import { ValidationError } from '@/entities/errors/common';
 import type { SubscriptionState } from '@/entities/models/subscription';
 
-async function subscriptionAction(_: unknown, formData: FormData): Promise<SubscriptionState> {
+async function subscriptionAction(_prevState: unknown, formData: FormData): Promise<SubscriptionState> {
   const data = { email: formData.get('email') ?? '' };
 
   try {
@@ -26,13 +26,13 @@ async function subscriptionAction(_: unknown, formData: FormData): Promise<Subsc
           fieldBlurs: error.fieldBlurs,
         },
       };
-    } else {
-      return {
-        status: 'error',
-        message: 'An error occurred while subscribing. Please try again later.',
-        form: { data: { email: '' }, fieldErrors: {}, fieldBlurs: {} },
-      };
     }
+
+    return {
+      status: 'error',
+      message: 'An error occurred while subscribing. Please try again later.',
+      form: { data: { email: '' }, fieldErrors: {}, fieldBlurs: {} },
+    };
   }
 }
 

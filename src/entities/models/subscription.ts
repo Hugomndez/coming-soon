@@ -1,11 +1,12 @@
-import * as z from 'zod/v3';
+import type { TypeOf, inferFlattenedErrors } from 'zod/v3';
+import { object, string } from 'zod/v3';
 
-export const subscriptionSchema = z.object({
-  email: z.string().trim().min(1, 'Email is required').email('Please enter a valid email address'),
+export const subscriptionSchema = object({
+  email: string().trim().min(1, 'Email is required').email('Please enter a valid email address'),
 });
 
-export type SubscriptionInput = z.infer<typeof subscriptionSchema>;
-export type FieldErrors = z.inferFlattenedErrors<typeof subscriptionSchema>['fieldErrors'];
+export type SubscriptionInput = TypeOf<typeof subscriptionSchema>;
+export type FieldErrors = inferFlattenedErrors<typeof subscriptionSchema>['fieldErrors'];
 
 export type FieldBlurs = {
   [K in keyof FieldErrors]: boolean;

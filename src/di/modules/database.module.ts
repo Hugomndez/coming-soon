@@ -5,6 +5,7 @@ function selectRepository() {
   if (process.env.NODE_ENV === 'test') {
     return new MockSubscriptionRepository();
   }
+
   return new SubscriptionRepository();
 }
 

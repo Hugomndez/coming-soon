@@ -3,7 +3,7 @@ import { EmailAlreadySubscribedError, ValidationError } from '@/entities/errors/
 import { subscriptionSchema } from '@/entities/models/subscription';
 
 export class SubscriptionController {
-  private _createSubscriptionUseCase: CreateSubscriptionUseCase;
+  private readonly _createSubscriptionUseCase: CreateSubscriptionUseCase;
 
   constructor(createSubscriptionUseCase: CreateSubscriptionUseCase) {
     this._createSubscriptionUseCase = createSubscriptionUseCase;
@@ -24,9 +24,9 @@ export class SubscriptionController {
     } catch (error) {
       if (error instanceof EmailAlreadySubscribedError) {
         throw new ValidationError(error.message, { email: [error.message] }, { email: true });
-      } else {
-        throw new Error('An unexpected error occurred');
       }
+
+      throw new Error('An unexpected error occurred');
     }
   }
 }

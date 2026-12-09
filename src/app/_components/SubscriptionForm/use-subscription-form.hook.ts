@@ -62,9 +62,8 @@ export default function useSubscriptionForm() {
 
   const formHasErrors = formState.status === 'field-error' || formState.status === 'error';
 
-  const isFieldError = (name: keyof SubscriptionState['form']['fieldErrors']) => {
-    return !!formState.form.fieldBlurs[name] && !!formState.form.fieldErrors[name];
-  };
+  const isFieldError = (name: keyof SubscriptionState['form']['fieldErrors']) =>
+    Boolean(formState.form.fieldBlurs[name]) && Boolean(formState.form.fieldErrors[name]);
 
   return {
     formState,
