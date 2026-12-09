@@ -1,6 +1,6 @@
 'use client';
-import FieldErrorMessage from '@/components/ui/field-error-message';
-import SubmitButton from '@/components/ui/submit-button';
+import FieldErrorMessage from '@/components/ui/field-error-message.component';
+import SubmitButton from '@/components/ui/submit-button.component';
 
 import useSubscriptionForm from './use-subscription-form.hook';
 

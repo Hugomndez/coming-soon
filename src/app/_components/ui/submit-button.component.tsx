@@ -1,7 +1,7 @@
 import type { HTMLAttributes } from 'react';
 import { useFormStatus } from 'react-dom';
 
-import Spinner from './spinner';
+import Spinner from './spinner.component';
 
 type SubmitButtonProps = HTMLAttributes<HTMLButtonElement> & {
   defaultText: string;
