@@ -4,6 +4,7 @@ import './src/env/env.client';
 import './src/env/env.server';
 
 const nextConfig: NextConfig = {
+  typedRoutes: true,
   reactCompiler: true,
   logging: { fetches: { fullUrl: true, hmrRefreshes: true }, browserToTerminal: true },
   experimental: {

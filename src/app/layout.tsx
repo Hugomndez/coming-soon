@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { Toaster } from 'react-hot-toast';
+import { libreFranklin } from '@/fonts';
 
 import '@/styles/globals.css';
-import { libreFranklin } from '@/fonts';
 
 export const metadata: Metadata = {
   title: 'Coming Soon!',
