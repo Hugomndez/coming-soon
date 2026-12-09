@@ -4,6 +4,16 @@ import './src/env/env.server';
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  logging: { fetches: { fullUrl: true, hmrRefreshes: true }, browserToTerminal: true },
+  experimental: {
+    mcpServer: true,
+    requestInsights: true,
+    turbopackRustReactCompiler: true,
+    turbopackGc: true,
+    turbopackLazyDynamicImports: true,
+    turbopackPluginRuntimeStrategy: 'forceWorkerThreads',
+    useTypeScriptCli: true,
+  },
 };
 
 export default nextConfig;
