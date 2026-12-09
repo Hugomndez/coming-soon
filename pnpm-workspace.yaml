@@ -1,0 +1,13 @@
+nodeVersion: 24.22.1
+engineStrict: true
+saveTypes: true
+saveExact: true
+
+autoDedupe: true
+dedupePeers: true
+resolvePeersFromWorkspaceRoot: true
+
+trustPolicy: no-downgrade
+
+allowBuilds:
+  sharp: true
