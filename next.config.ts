@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
   logging: { fetches: { fullUrl: true, hmrRefreshes: true }, browserToTerminal: true },
   experimental: {
+    inlineCss: true,
     mcpServer: true,
     requestInsights: true,
     turbopackRustReactCompiler: true,
